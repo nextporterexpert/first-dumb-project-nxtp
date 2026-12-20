@@ -1,0 +1,1 @@
+This is my first project on github chat. this project aint really much cause idc about it, but if you want the code (easy af to make btw), go ahead.
